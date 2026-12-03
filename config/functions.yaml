@@ -42,7 +42,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
 spec:
-  package: quay.io/konflux-ci/crossplane-components/function-patch-and-transform@sha256:832b1f918ec1802b2184f5a83c77671eb3790ce45bf26eef170304b33507d435
+  package: quay.io/konflux-ci/crossplane-components/function-patch-and-transform@sha256:e7e5ea7f6e833381601dd9e1d30bcefd0f8bff2a0e1877ecd79c0a307e73184e
   runtimeConfigRef:
     name: function-runtime-config
 
@@ -54,7 +54,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
 spec:
-  package: quay.io/konflux-ci/crossplane-components/function-go-templating@sha256:cfc5bd9522d5667f9c7d533bbceb6b0bdfdf4b25468733580b01e654fb1edc35
+  package: quay.io/konflux-ci/crossplane-components/function-go-templating@sha256:083c0649a54756ab06d81fbdf856df25f320dc7efa987c73227fc1dbd8351f0c
   runtimeConfigRef:
     name: function-runtime-config
 
@@ -66,6 +66,6 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
 spec:
-  package: quay.io/konflux-ci/crossplane-components/function-auto-ready@sha256:675d475cf7bb9f31656ac255a09dd8ebc004821c9be96d22526d4f13b7e29e96
+  package: quay.io/konflux-ci/crossplane-components/function-auto-ready@sha256:5d9f916b376f88c42291e4bc10e68e642bceb1defe85c3d1519017d3e278c591
   runtimeConfigRef:
     name: function-runtime-config
