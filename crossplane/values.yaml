@@ -7,7 +7,7 @@ rbacManager:
   deploy: false
 
 image:
-  repository: quay.io/konflux-ci/crossplane-components@sha256:8a1137c944a8ecf6bcfef41953982118f7d9b1274ef1b13298643e9db229b528
+  repository: quay.io/konflux-ci/crossplane-components@sha256:cab0e91d515e2493698ab5b2670c85af81c3428fe0fefab1e28cee72f9793aa5
   tag: ""
   ignoreTag: true
   pullPolicy: IfNotPresent
