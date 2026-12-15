@@ -13,7 +13,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
 spec:
-  package: quay.io/konflux-ci/crossplane-components/provider-kubernetes@sha256:e4c5df80d6ba9f9877b91fca09f9aa5afaa746044b07ae3d8ae01eb3f3cc6f5a
+  package: quay.io/konflux-ci/crossplane-components/provider-kubernetes@sha256:429edad6c1f0a0212e7699360ac069620e2c8975719ed1a1a2e1024a0ad2e6f6
   runtimeConfigRef:
     name: provider-kubernetes-runtime-config
 
